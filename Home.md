@@ -1,3 +1,33 @@
-Welcome to the ng2-dragula wiki!
+How to add to different seed projects:
 
-Learn how to setup `ng2-dragula` for [various seed projects here](https://github.com/valor-software/ng2-dragula/wiki/How-To).
+### [angular2-seed](https://github.com/mgechev/angular2-seed)
+
+In `tools/config.ts`, add `dragula` to the following:
+```
+// ----------------
+// SystemsJS Configuration.
+const SYSTEM_CONFIG_DEV = {
+  defaultJSExtensions: true,
+  paths: {
+    [BOOTSTRAP_MODULE]: `${APP_BASE}${BOOTSTRAP_MODULE}`,
+    'angular2/*': `${APP_BASE}angular2/*`,
+    'rxjs/*': `${APP_BASE}rxjs/*`,
+    'dragula': `${APP_BASE}node_modules/dragula/dist/dragula.min`,
+    '*': `${APP_BASE}node_modules/*`
+  },
+  packages: {
+    angular2: { defaultExtension: false },
+    rxjs: { defaultExtension: false }
+  }
+};
+
+export const SYSTEM_BUILDER_CONFIG = {
+  defaultJSExtensions: true,
+  paths: {
+    [`${TMP_DIR}/*`]: `${TMP_DIR}/*`,
+    'dragula': `node_modules/dragula/dist/dragula.min.js`,
+    '*': 'node_modules/*'
+  }
+};
+```
+
