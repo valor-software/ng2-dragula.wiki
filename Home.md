@@ -1,6 +1,11 @@
 How to add to different seed projects:
 
-### [angular2-seed](https://github.com/mgechev/angular2-seed)
+* [angular2-seed](#angular2-seed)
+* [angular2-webpack](#angular2-webpack)
+
+### angular2-seed
+
+https://github.com/mgechev/angular2-seed
 
 Import into your component using this path:
 ```
@@ -34,5 +39,19 @@ export const SYSTEM_BUILDER_CONFIG = {
     '*': 'node_modules/*'
   }
 };
+```
+
+### angular2-webpack
+
+https://github.com/preboot/angular2-webpack
+
+There is nothing you need to do other than install the lib:
+```
+npm install ng2-dragula dragula --save
+```
+
+Then import as normal:
+```
+import {DragulaService, Dragula} from 'ng2-dragula/ng2-dragula';
 ```
 
