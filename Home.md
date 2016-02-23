@@ -2,6 +2,11 @@ How to add to different seed projects:
 
 ### [angular2-seed](https://github.com/mgechev/angular2-seed)
 
+Import into your component using this path:
+```
+import {DragulaService, Dragula} from 'ng2-dragula/ng2-dragula';
+```
+
 In `tools/config.ts`, add `dragula` to the following:
 ```
 // ----------------
