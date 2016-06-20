@@ -37,7 +37,7 @@ How to configure if using 5 Min Quickstart guide application from [angular.io do
         },
         paths: {
           'dragula': 'node_modules/dragula/dist/dragula.js',
-          'ng2-dragula/*': 'node_modules/ng2-dragula/ng2-dragula.js',
+          'ng2-dragula': 'node_modules/ng2-dragula',
           'angular2/*': 'node_modules/angular2/*',
           'rxjs/*': 'node_modules/rxjs/*'
         }
