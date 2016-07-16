@@ -168,3 +168,7 @@ Then import as normal:
 import {DragulaService, Dragula} from 'ng2-dragula/ng2-dragula';
 ```
 
+Finally, import the css in `src/vendor.ts`:
+```
+import 'dragula/dist/dragula.css';
+```
